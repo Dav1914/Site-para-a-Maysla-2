@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Kitty World</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Quicksand',sans-serif;
+            background:#ffeaf5;
+            color:#555;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        header{
+            background:linear-gradient(135deg,#ff8fc4,#ffb6d9,#ffd5ea);
+            text-align:center;
+            padding:50px 20px;
+            box-shadow:0 4px 20px rgba(0,0,0,.15);
+        }
+
+        header h1{
+            color:white;
+            font-size:55px;
+            margin-bottom:15px;
+            text-shadow:2px 2px 6px rgba(0,0,0,.2);
+        }
+
+        header p{
+            color:white;
+            font-size:20px;
+        }
+
+        nav{
+            background:white;
+            display:flex;
+            justify-content:center;
+            gap:35px;
+            padding:18px;
+            box-shadow:0 2px 10px rgba(0,0,0,.08);
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#ff4fa0;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#ff006e;
+        }
+
+        .banner{
+            width:100%;
+            height:420px;
+            object-fit:cover;
+            display:block;
+        }
+
+        main{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        section{
+            background:white;
+            border-radius:22px;
+            padding:35px;
+            margin-bottom:35px;
+            box-shadow:0 12px 30px rgba(0,0,0,.08);
+        }
+
+        h2{
+            color:#ff3b93;
+            margin-bottom:20px;
+            font-size:34px;
+        }
+
+        p{
+            line-height:1.9;
+            font-size:18px;
+            margin-bottom:18px;
+        }
+
+        .sobre{
+            display:flex;
+            align-items:center;
+            gap:35px;
+            flex-wrap:wrap;
+        }
+
+        .sobre img{
+            width:320px;
+            border-radius:20px;
+            box-shadow:0 10px 20px rgba(0,0,0,.15);
+        }
+
+        .texto{
+            flex:1;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:25px;
+            margin-top:20px;
+        }
+
+        .card{
+            background:#fff4fa;
+            padding:25px;
+            border-radius:18px;
+            text-align:center;
+            transition:.3s;
+            border:2px solid #ffd3e6;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 10px 20px rgba(0,0,0,.1);
+        }
+
+        .card h3{
+            color:#ff4fa0;
+            margin-bottom:12px;
+        }
+
+        .galeria{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:20px;
+        }
+
+        .galeria img{
+            width:100%;
+            border-radius:18px;
+            transition:.4s;
+        }
+
+        .galeria img:hover{
+            transform:scale(1.03);
+        }
+
+        ul{
+            margin-left:25px;
+            line-height:2;
+            font-size:18px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        th{
+            background:#ff9fcb;
+            color:white;
+        }
+
+        th,td{
+            padding:15px;
+            border:1px solid #ffd3e6;
+            text-align:center;
+        }
+
+        tr:nth-child(even){
+            background:#fff6fb;
+        }
+
+        .botao{
+            display:inline-block;
+            margin-top:20px;
+            background:#ff4fa0;
+            color:white;
+            padding:14px 28px;
+            text-decoration:none;
+            border-radius:30px;
+            transition:.3s;
+        }
+
+        .botao:hover{
+            background:#ff0f82;
+        }
+
+        footer{
+            background:#ff8fc4;
+            color:white;
+            text-align:center;
+            padding:35px;
+            margin-top:40px;
+        }
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:38px;
+            }
+
+            .sobre{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            nav{
+                flex-wrap:wrap;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🎀 Hello Kitty World 🎀</h1>
+
+    <p>Bem-vinda a esse protótipo de site. Depois me fala oque achou!</p>
+
+</header>
+
+<nav>
+
+    <a href="#sobre">Sobre</a>
+    <a href="#familia">Família</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#curiosidades">Curiosidades</a>
+
+</nav>
+
+<!-- COLOQUE A IMAGEM DO BANNER -->
+<img src="C:\Users\psira\Downloads\index.html\Isso ai.jpeg" class="banner">
+
+<main>
+
+<section id="sobre">
+
+<h2>🐱 Quem é a Hello Kitty?</h2>
+
+<div class="sobre">
+
+<img src="C:\Users\psira\Downloads\index.html\hello-kitty.png.jpg">
+
+<div class="texto">
+
+<p>
+
+Hello Kitty, cujo nome verdadeiro é <strong>Kitty White</strong>,
+é uma personagem criada pela Sanrio em 1974.
+Ela mora em Londres com sua família e conquistou milhões de fãs
+ao redor do mundo graças ao seu jeito gentil, simpático e otimista.
+
+</p>
+
+<p>
+
+Ela ama fazer novos amigos, cozinhar biscoitos, tocar piano,
+colecionar objetos fofos e espalhar felicidade por onde passa.
+
+</p>
+
+<p>
+
+Seu famoso laço vermelho tornou-se um dos símbolos mais conhecidos
+da cultura pop japonesa.
+
+</p>
+
+<a href="https://www.sanrio.com" target="_blank" class="botao">
+
+Conheça a Sanrio
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="familia">
+
+<h2>👨‍👩‍👧‍👧 Família White</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>💗 Mary White</h3>
+
+<p>Mãe da Kitty. Ama cozinhar doces deliciosos.</p>
+
+</div>
+
+<div class="card">
+
+<h3>💗 George White</h3>
+
+<p>Pai da Kitty. Muito divertido e aventureiro.</p>
+
+</div>
+
+<div class="card">
+
+<h3>💗 Mimmy White</h3>
+
+<p>Irmã gêmea da Kitty. Usa um lindo laço amarelo.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🐱 Charmmy Kitty</h3>
+
+<p>O adorável gatinho de estimação da Hello Kitty.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>📸 Galeria</h2>
+
+<div class="galeria">
+
+<img src="galeria1.jpg">
+
+<img src="galeria2.jpg">
+
+<img src="galeria3.jpg">
+
+<img src="galeria4.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>📋 Informações</h2>
+
+<table>
+
+<tr>
+
+<th>Nome</th>
+
+<th>Aniversário</th>
+
+<th>Origem</th>
+
+<th>Criadora</th>
+
+</tr>
+
+<tr>
+
+<td>Kitty White</td>
+
+<td>1º de Novembro</td>
+
+<td>Londres</td>
+
+<td>Sanrio</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section id="curiosidades">
+
+<h2>🌸 Curiosidades</h2>
+
+<ul>
+
+<li>✨ Criada em 1974.</li>
+
+<li>✨ Presente em mais de 130 países.</li>
+
+<li>✨ Possui centenas de produtos oficiais.</li>
+
+<li>✨ Seu símbolo é o famoso laço vermelho.</li>
+
+<li>✨ Ela mede aproximadamente cinco maçãs de altura.</li>
+
+<li>✨ É um dos maiores ícones da cultura pop japonesa.</li>
+
+</ul>
+
+</section>
+
+</main>
+
+<footer>
+
+<h2>🎀 Obrigado pela visita! 🎀</h2>
+
+<p>
+
+Site criado apenas para fins educativos e como homenagem à personagem.
+
+</p>
+
+<p>
+
+© 2026 Hello Kitty World
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
